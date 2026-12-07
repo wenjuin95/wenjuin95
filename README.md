@@ -14,31 +14,51 @@
 
 ### 🤖 AI & Machine Learning
 
-| Focus Area | Technologies |
-| :--- | :--- |
-| **Vision ML** | OpenCV · MediaPipe |
-| **AI Integration** | LLM APIs · Prompt Engineering · OCR |
+<table>
+  <tr>
+    <td> <b>AL & ML</b>  </td>
+    <td>  <img src="https://img.shields.io/badge/OpenCV-e8e8e8?style=for-the-badge&logo=OpenCV&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/MediaPipe-00cca0?style=for-the-badge&logo=MediaPipe&logoColor=white" alt="MediaPipe"> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> </td>
+  </tr>
+</table>
 
 ### 🧑‍💻 Programming Languages
 
-| Focus Area | Technologies |
-| :--- | :--- |
-| **Systems & Core** | C · C++ · Java · SQL |
-| **Web & Scripting** | JavaScript · TypeScript · Python · HTML5 · CSS3 |
+<table>
+  <tr>
+    <td> <b>Systems & Core</b>  </td>
+    <td> <img src="https://img.shields.io/badge/C%20Programming-3178C6?style=for-the-badge&logo=C&logoColor=white" alt="C Programming"> <img src="https://img.shields.io/badge/C%2B%2B-3178C6?style=for-the-badge&logo=C%2B%2B&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Java-d90000?style=for-the-badge&logo=Java%20&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/SQL-f59e25?style=for-the-badge&logo=SQL&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"> </td>
+  </tr>
+  <tr>
+    <td> <b>Web & Scripting</b> </td>
+    <td> <img src="https://img.shields.io/badge/JavaScript-fff200?style=for-the-badge&logo=JavaScript&logoColor=white" alt="Javascript"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/HTML-de2804?style=for-the-badge&logo=html&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> </td>
+  </tr>
+</table>
 
 ### ⚙️ Frameworks & Libraries
 
-| Focus Area | Technologies |
-| :--- | :--- |
-| **Frontend** | React Native · Next.js |
-| **Backend** | Node.js |
+<table>
+  <tr>
+    <td> <b>Frontend</b>  </td>
+    <td> <img src="https://img.shields.io/badge/React-00ccbe?style=for-the-badge&logo=React&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"> </td>
+  </tr>
+  <tr>
+    <td> <b>Backend</b> </td>
+    <td> <img src="https://img.shields.io/badge/Node-2b8f00?style=for-the-badge&logo=Node&logoColor=white" alt="Node"> </td>
+  </tr>
+</table>
 
 ### 🛠 Tools & Infrastructure
 
-| Focus Area | Technologies |
-| :--- | :--- |
-| **Databases** | MariaDB · SQLite · Prisma |
-| **DevOps & Control** | Nginx · Docker |
+<table>
+  <tr>
+    <td> <b>Databases</b>  </td>
+    <td> <img src="https://img.shields.io/badge/SQLite-4b9ebf?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/MariaDB-01403e?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"> <img src="https://img.shields.io/badge/Prisma-072a2e?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"> </td>
+  </tr>
+  <tr>
+    <td> <b>DevOps & Control</b> </td>
+    <td> <img src="https://img.shields.io/badge/nginx-139100?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"> <img src="https://img.shields.io/badge/Docker-00ccff?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"> </td>
+  </tr>
+</table>
 
 
 

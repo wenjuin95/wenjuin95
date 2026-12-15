@@ -63,7 +63,7 @@
   <rect class="border-glow" x="1" y="1" width="848" height="168" rx="12" stroke="#E0F2FE" stroke-width="1.5" />
 
   
-  <text x="48" y="72" class="title">Hey there, I'm Low</text>
+  <text x="48" y="72" class="title">Hi, I'm Low</text>
   <text x="48" y="108" class="sub"><tspan class="accent">$</tspan> low --role="Full-Stack &amp; AI Learner" --school="42 Kuala Lumpur"</text>
   <rect x="615" y="94" width="5" height="17" class="cursor" />
 </svg>

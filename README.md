@@ -2,18 +2,16 @@
 
   <img src="./profile/profile-svg.svg" width="100%" alt="Low - 42 Kuala Lumpur | AI & Systems" />
 
-  <br /><br />
 
-  <img src="https://komarev.com/ghpvc/?username=wenjuin95&style=for-the-badge&color=0284c7&label=VIEWS" alt="Views" />
 
 </div>
 
-<br />
-
-* 👦 **Name:** Low
-* 📚 **Education:** Student at **42 Kuala Lumpur**
 * 🤖 **Focus:** Aspiring AI Engineer integrating machine learning with robust software systems
 * 🧑‍💻 **Interests:** Intelligent applications, computer vision tools, and automated AI workflows
+  
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=wenjuin95&style=for-the-badge&color=0284c7&label=VIEWS" alt="Views" />
+</div>
 
 <br /><br />
 <div align="center"><img src="./profile/divider-svg.svg" width="100%" alt="Divider" /></div>
@@ -118,19 +116,6 @@
 <div align="center"><img src="./profile/divider-svg.svg" width="100%" alt="Divider" /></div>
 <br /><br />
 
-### 🌐 Social
-
-<a href="https://www.linkedin.com/in/lowwenjuin95/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
-</a>
-<a href="https://low-wen-juin.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" alt="Portfolio" />
-</a>
-
-<br /><br />
-<div align="center"><img src="./profile/divider-svg.svg" width="100%" alt="Divider" /></div>
-<br /><br />
-
 ### 📊 GitHub Stats
 
 <div>
@@ -147,3 +132,16 @@
     </tr>
   </table>
 </div>
+
+<br /><br />
+<div align="center"><img src="./profile/divider-svg.svg" width="100%" alt="Divider" /></div>
+<br /><br />
+
+### 🌐 Social
+
+<a href="https://www.linkedin.com/in/lowwenjuin95/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
+</a>
+<a href="https://low-wen-juin.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" alt="Portfolio" />
+</a>

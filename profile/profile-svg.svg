@@ -5,12 +5,21 @@
       0% { stroke-dashoffset: 2020; }
       100% { stroke-dashoffset: 0; }
     }
+    @keyframes drift {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.6; }
+      50% { transform: translate(42px, -10px) scale(1.06); opacity: 0.9; }
+    }
     .title { font: 700 32px 'Segoe UI', Ubuntu, Sans-Serif; fill: #F8FAFC; }
-    .sub { font: 500 15px 'Fira Code', monospace; fill: #E0F2FE; }
-    .cursor { animation: blink 1s infinite; fill: #7DD3FC; }
+    .sub { font: 500 15px 'Fira Code', monospace; fill: #94A3B8; }
+    .accent { fill: #FFFFFF; }
+    .cursor { animation: blink 1s infinite; fill: #FFFFFF; }
     .border-glow {
       stroke-dasharray: 280 1740;
       animation: trace 5s linear infinite;
+    }
+    .ambient-orb {
+      animation: drift 8s ease-in-out infinite;
+      transform-origin: center;
     }
   </style>
 
@@ -18,11 +27,18 @@
     <clipPath id="card-clip">
       <rect x="1" y="1" width="848" height="168" rx="12" />
     </clipPath>
-    <linearGradient id="bg-grad" x1="0" y1="0" x2="850" y2="170" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0f172a" />
-      <stop offset="50%" stop-color="#1d4ed8" />
-      <stop offset="100%" stop-color="#06b6d4" />
-    </linearGradient>
+    <pattern id="dark-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.75" stroke-opacity="0.65" />
+    </pattern>
+    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.32" />
+      <stop offset="65%" stop-color="#0EA5E9" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb-indigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
     <linearGradient id="glow" x1="0" y1="0" x2="850" y2="170" gradientUnits="userSpaceOnUse">
       <stop stop-color="#38BDF8" />
       <stop offset="0.5" stop-color="#A5F3FC" />
@@ -35,18 +51,19 @@
 
   
   <g clip-path="url(#card-clip)">
-    <rect x="1" y="1" width="848" height="168" fill="url(#bg-grad)" />
-    <path d="M0 122 C 210 92, 420 152, 640 118 C 740 102, 805 112, 850 126 L 850 170 L 0 170 Z" fill="#0f172a" fill-opacity="0.32" />
-    <path d="M0 138 C 240 162, 470 105, 850 142 L 850 170 L 0 170 Z" fill="#06b6d4" fill-opacity="0.22" />
+    <rect x="1" y="1" width="848" height="168" fill="#0D1117" />
+    <rect x="1" y="1" width="848" height="168" fill="url(#dark-grid)" />
+    <ellipse class="ambient-orb" cx="670" cy="45" rx="230" ry="120" fill="url(#orb-cyan)" />
+    <ellipse class="ambient-orb" cx="220" cy="145" rx="210" ry="110" fill="url(#orb-cyan)" />
   </g>
 
   
-  <rect x="1" y="1" width="848" height="168" rx="12" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" />
+  <rect x="1" y="1" width="848" height="168" rx="12" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5" />
   <rect class="border-glow" x="1" y="1" width="848" height="168" rx="12" stroke="url(#glow)" stroke-width="2" filter="url(#blur)" />
   <rect class="border-glow" x="1" y="1" width="848" height="168" rx="12" stroke="#E0F2FE" stroke-width="1.5" />
 
   
   <text x="48" y="72" class="title">Hey there, I'm Low</text>
-  <text x="48" y="108" class="sub">$ student --school="42 Kuala Lumpur" --focus="AI &amp; Systems"</text>
-  <rect x="615" y="94" width="9" height="17" class="cursor" />
+  <text x="48" y="108" class="sub"><tspan class="accent">$</tspan> low --role="Full-Stack &amp; AI Learner" --school="42 Kuala Lumpur"</text>
+  <rect x="615" y="94" width="5" height="17" class="cursor" />
 </svg>

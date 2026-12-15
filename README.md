@@ -116,9 +116,9 @@
 <div align="center"><img src="./profile/divider-svg.svg" width="100%" alt="Divider" /></div>
 <br /><br />
 
-### 📊 GitHub Stats
 
-<div>
+<div align="center">
+  <h3>📊 GitHub Stats</h3>
   <table>
     <tr>
       <td>
@@ -137,11 +137,13 @@
 <div align="center"><img src="./profile/divider-svg.svg" width="100%" alt="Divider" /></div>
 <br /><br />
 
-### 🌐 Social
-
-<a href="https://www.linkedin.com/in/lowwenjuin95/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
-</a>
-<a href="https://low-wen-juin.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" alt="Portfolio" />
-</a>
+<div align="center">
+  <h3>🌐 Social</h3>
+  
+  <a href="https://www.linkedin.com/in/lowwenjuin95/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  </a>
+  <a href="https://low-wen-juin.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" alt="Portfolio" />
+  </a>
+</div>

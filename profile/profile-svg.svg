@@ -9,10 +9,10 @@
       0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.6; }
       50% { transform: translate(42px, -10px) scale(1.06); opacity: 0.9; }
     }
-    .title { font: 700 32px 'Segoe UI', Ubuntu, Sans-Serif; fill: #F8FAFC; }
-    .sub { font: 500 15px 'Fira Code', monospace; fill: #94A3B8; }
-    .accent { fill: #FFFFFF; }
-    .cursor { animation: blink 1s infinite; fill: #FFFFFF; }
+    .title { font: 700 32px 'Segoe UI', Ubuntu, Sans-Serif; fill: #FAF9F6; }
+    .sub { font: 500 15px 'Fira Code', monospace; fill: #A8A29E; }
+    .accent { fill: #F59E0B; }
+    .cursor { animation: blink 1s infinite; fill: #F59E0B; }
     .border-glow {
       stroke-dasharray: 280 1740;
       animation: trace 5s linear infinite;
@@ -28,42 +28,38 @@
       <rect x="1" y="1" width="848" height="168" rx="12" />
     </clipPath>
     <pattern id="dark-grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.75" stroke-opacity="0.65" />
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#292524" stroke-width="0.75" stroke-opacity="0.75" />
     </pattern>
-    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.32" />
-      <stop offset="65%" stop-color="#0EA5E9" stop-opacity="0.08" />
+    <radialGradient id="orb-orange-primary" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.32" />
+      <stop offset="65%" stop-color="#D97706" stop-opacity="0.08" />
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="orb-indigo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+    <radialGradient id="orb-orange-secondary" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B45309" stop-opacity="0.22" />
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="glow" x1="0" y1="0" x2="850" y2="170" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#38BDF8" />
-      <stop offset="0.5" stop-color="#A5F3FC" />
-      <stop offset="1" stop-color="#38BDF8" />
+      <stop stop-color="#C2410C" />
+      <stop offset="0.5" stop-color="#F59E0B" />
+      <stop offset="1" stop-color="#C2410C" />
     </linearGradient>
     <filter id="blur" x="-4" y="-4" width="858" height="178" filterUnits="userSpaceOnUse">
       <feGaussianBlur stdDeviation="2.5" />
     </filter>
   </defs>
 
-  
   <g clip-path="url(#card-clip)">
     <rect x="1" y="1" width="848" height="168" fill="#0D1117" />
     <rect x="1" y="1" width="848" height="168" fill="url(#dark-grid)" />
-    <ellipse class="ambient-orb" cx="670" cy="45" rx="230" ry="120" fill="url(#orb-cyan)" />
-    <ellipse class="ambient-orb" cx="220" cy="145" rx="210" ry="110" fill="url(#orb-cyan)" />
+    <ellipse class="ambient-orb" cx="670" cy="45" rx="1030" ry="120" fill="url(#orb-orange-primary)" />
   </g>
 
-  
-  <rect x="1" y="1" width="848" height="168" rx="12" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5" />
+  <rect x="1" y="1" width="848" height="168" rx="12" stroke="#C2410C" stroke-opacity="0.28" stroke-width="1.5" />
   <rect class="border-glow" x="1" y="1" width="848" height="168" rx="12" stroke="url(#glow)" stroke-width="2" filter="url(#blur)" />
-  <rect class="border-glow" x="1" y="1" width="848" height="168" rx="12" stroke="#E0F2FE" stroke-width="1.5" />
+  <rect class="border-glow" x="1" y="1" width="848" height="168" rx="12" stroke="#FDE68A" stroke-width="1.5" />
 
-  
   <text x="48" y="72" class="title">Hi, I'm Low</text>
   <text x="48" y="108" class="sub"><tspan class="accent">$</tspan> low --role="Full-Stack &amp; AI Learner" --school="42 Kuala Lumpur"</text>
-  <rect x="615" y="94" width="5" height="17" class="cursor" />
+  <rect x="635" y="94" width="5" height="17" class="cursor" />
 </svg>

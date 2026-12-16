@@ -1,11 +1,44 @@
 <svg width="850" height="12" viewBox="0 0 850 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <line x1="0" y1="6" x2="850" y2="6" stroke="url(#grad)" stroke-width="1.5" />
-  <circle cx="425" cy="6" r="3" fill="#38BDF8" />
+  <style>
+    @keyframes sweepLeftToRight {
+      0% { transform: translateX(-425px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(425px); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.75; transform: scale(0.95); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+    .glow-orb {
+      animation: sweepLeftToRight 3.8s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .center-dot {
+      animation: pulseDot 1.9s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+  </style>
+
   <defs>
     <linearGradient id="grad" x1="0" y1="6" x2="850" y2="6" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#38BDF8" stop-opacity="0" />
-      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.7" />
-      <stop offset="1" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0" />
+      <stop offset="50%" stop-color="#D97706" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#C2410C" stop-opacity="0" />
     </linearGradient>
+    <radialGradient id="orb-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#C2410C" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#C2410C" stop-opacity="0" />
+    </radialGradient>
   </defs>
+
+  <line x1="0" y1="6" x2="850" y2="6" stroke="url(#grad)" stroke-width="1.5" />
+
+  <g class="glow-orb">
+    <ellipse cx="425" cy="6" rx="48" ry="5" fill="url(#orb-glow)" />
+    <circle class="center-dot" cx="425" cy="6" r="3" fill="#F59E0B" />
+  </g>
 </svg>

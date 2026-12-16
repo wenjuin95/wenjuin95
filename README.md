@@ -103,6 +103,7 @@
 
 | Era | Track | Project & Highlights |
 | :---: | :---: | :--- |
+| **2026** | `AI & Agents` |  [**Weather Forecast**](https://github.com/wenjuin95/ai-weather-forecast)<br />A weather app using AI to explain real-time conditions and forecasts. |
 | **2026** | `AI & Agents` |  [**Expenses Tracker**](https://github.com/wenjuin95/AI-Expenses-Tracker)<br />Purely client-side web application leveraging the Google Gemini API to parse receipts into structured financial data. |
 | **2026** | `AI & Agents` |  [**Discord Automation**](https://github.com/wenjuin95/discord-automation)<br />Scheduled automation script delivering daily greetings, live weather, Air Quality Index (AQI) reports, and AI-powered lifestyle advice. |
 | **2026** | `AI DevTools` |  [**AI Commit Message Generator**](https://github.com/wenjuin95/ai-commit)<br />CLI tool that automatically analyzes staged diffs to generate meaningful Git commit messages. |

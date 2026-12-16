@@ -103,9 +103,9 @@
 
 | Era | Track | Project & Highlights |
 | :---: | :---: | :--- |
-| **2026** | `AI & Agents` |  [**Weather Forecast**](https://github.com/wenjuin95/ai-weather-forecast)<br />A weather app using AI to explain real-time conditions and forecasts. |
-| **2026** | `AI & Agents` |  [**Expenses Tracker**](https://github.com/wenjuin95/AI-Expenses-Tracker)<br />Purely client-side web application leveraging the Google Gemini API to parse receipts into structured financial data. |
-| **2026** | `AI & Agents` |  [**Discord Automation**](https://github.com/wenjuin95/discord-automation)<br />Scheduled automation script delivering daily greetings, live weather, Air Quality Index (AQI) reports, and AI-powered lifestyle advice. |
+| **2026** | `AI-Powered` |  [**Weather Forecast**](https://github.com/wenjuin95/ai-weather-forecast)<br />A weather app using AI to explain real-time conditions and forecasts. |
+| **2026** | `AI-Powered` |  [**Expenses Tracker**](https://github.com/wenjuin95/AI-Expenses-Tracker)<br />Purely client-side web application leveraging the Google Gemini API to parse receipts into structured financial data. |
+| **2026** | `AI & Automation` |  [**Discord Automation**](https://github.com/wenjuin95/discord-automation)<br />Scheduled automation script delivering daily greetings, live weather, Air Quality Index (AQI) reports, and AI-powered lifestyle advice. |
 | **2026** | `AI DevTools` |  [**AI Commit Message Generator**](https://github.com/wenjuin95/ai-commit)<br />CLI tool that automatically analyzes staged diffs to generate meaningful Git commit messages. |
 | **2026** | `AI DevTools` |  [**AI Code Review**](https://github.com/wenjuin95/AI-code-review)<br />Lightweight AI-assisted Pull Request reviewer for automated code feedback. |
 | **2026** | `Full-Stack` |  [**Malaysia Currency Exchange**](https://github.com/wenjuin95/MYR-Currency-Exchange)<br />Lightweight, ad-free currency exchange web application tailored specifically for the Malaysian market. |
